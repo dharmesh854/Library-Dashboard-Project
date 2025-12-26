@@ -1,0 +1,101 @@
+Transaction ID,Date,User ID,Book Title,Genre,Borrowing Duration (Days)
+1,2024-04-02,1015,ML Guide,AI,15
+2,2024-01-21,1039,Statistics Made Easy,Math,23
+3,2024-03-28,1036,AI Future,AI,12
+4,2024-05-29,1002,AI Future,AI,28
+5,2024-06-06,1038,ML Guide,AI,6
+6,2024-01-21,1033,ML Guide,AI,16
+7,2024-01-22,1044,Data Science 101,Data Science,29
+8,2024-02-28,1042,Python Basics,Programming,20
+9,2024-06-23,1044,Web Development,Programming,27
+10,2024-03-04,1003,ML Guide,AI,9
+11,2024-05-14,1021,AI Future,AI,13
+12,2024-05-11,1025,Data Science 101,Data Science,18
+13,2024-01-09,1026,Data Science 101,Data Science,25
+14,2024-03-24,1028,Data Science 101,Data Science,19
+15,2024-06-20,1008,ML Guide,AI,19
+16,2024-03-21,1036,AI Future,AI,22
+17,2024-01-02,1006,ML Guide,AI,26
+18,2024-01-04,1029,Data Science 101,Data Science,22
+19,2024-02-13,1034,Data Science 101,Data Science,14
+20,2024-01-14,1031,Web Development,Programming,20
+21,2024-02-09,1021,Web Development,Programming,20
+22,2024-03-22,1047,Statistics Made Easy,Math,25
+23,2024-05-03,1045,Data Science 101,Data Science,13
+24,2024-01-15,1045,Statistics Made Easy,Math,5
+25,2024-03-11,1009,Python Basics,Programming,28
+26,2024-05-15,1024,Python Basics,Programming,15
+27,2024-03-21,1008,AI Future,AI,7
+28,2024-02-02,1005,AI Future,AI,14
+29,2024-02-10,1028,Data Science 101,Data Science,11
+30,2024-03-12,1012,Python Basics,Programming,6
+31,2024-02-17,1023,Python Basics,Programming,28
+32,2024-04-08,1044,Statistics Made Easy,Math,12
+33,2024-02-04,1001,Web Development,Programming,7
+34,2024-06-23,1014,Statistics Made Easy,Math,7
+35,2024-01-05,1026,Python Basics,Programming,27
+36,2024-04-12,1027,Web Development,Programming,13
+37,2024-02-11,1013,Data Science 101,Data Science,23
+38,2024-02-21,1032,Python Basics,Programming,8
+39,2024-05-30,1039,Web Development,Programming,17
+40,2024-01-29,1036,AI Future,AI,17
+41,2024-03-26,1028,AI Future,AI,6
+42,2024-02-14,1006,Data Science 101,Data Science,16
+43,2024-03-24,1030,ML Guide,AI,15
+44,2024-04-01,1025,Data Science 101,Data Science,11
+45,2024-05-08,1027,Web Development,Programming,29
+46,2024-01-03,1039,ML Guide,AI,10
+47,2024-05-16,1037,AI Future,AI,5
+48,2024-06-20,1024,AI Future,AI,19
+49,2024-04-27,1032,AI Future,AI,28
+50,2024-06-28,1049,Python Basics,Programming,21
+51,2024-02-21,1012,Data Science 101,Data Science,11
+52,2024-05-10,1049,Data Science 101,Data Science,9
+53,2024-03-21,1049,Python Basics,Programming,6
+54,2024-02-23,1023,Data Science 101,Data Science,9
+55,2024-05-08,1019,Python Basics,Programming,6
+56,2024-06-20,1026,Statistics Made Easy,Math,10
+57,2024-05-02,1017,ML Guide,AI,10
+58,2024-04-25,1034,Statistics Made Easy,Math,10
+59,2024-05-18,1048,Web Development,Programming,20
+60,2024-05-03,1006,Python Basics,Programming,20
+61,2024-01-03,1020,Statistics Made Easy,Math,8
+62,2024-03-30,1003,AI Future,AI,23
+63,2024-04-05,1007,ML Guide,AI,24
+64,2024-06-09,1040,Python Basics,Programming,11
+65,2024-04-13,1001,Data Science 101,Data Science,15
+66,2024-06-26,1023,ML Guide,AI,14
+67,2024-01-07,1016,AI Future,AI,20
+68,2024-02-29,1049,Python Basics,Programming,6
+69,2024-02-17,1012,Python Basics,Programming,9
+70,2024-06-08,1009,Statistics Made Easy,Math,13
+71,2024-05-26,1048,AI Future,AI,20
+72,2024-05-27,1024,AI Future,AI,26
+73,2024-05-31,1011,Python Basics,Programming,21
+74,2024-06-14,1040,ML Guide,AI,24
+75,2024-04-21,1025,Web Development,Programming,7
+76,2024-04-02,1018,Python Basics,Programming,18
+77,2024-02-23,1035,Data Science 101,Data Science,20
+78,2024-06-17,1036,Statistics Made Easy,Math,5
+79,2024-02-02,1014,ML Guide,AI,25
+80,2024-05-07,1008,ML Guide,AI,11
+81,2024-05-24,1033,AI Future,AI,20
+82,2024-04-24,1022,ML Guide,AI,27
+83,2024-06-06,1038,Web Development,Programming,10
+84,2024-02-20,1008,Statistics Made Easy,Math,6
+85,2024-01-30,1033,Statistics Made Easy,Math,19
+86,2024-03-01,1048,Python Basics,Programming,23
+87,2024-02-04,1049,ML Guide,AI,21
+88,2024-06-06,1029,ML Guide,AI,18
+89,2024-01-06,1035,Statistics Made Easy,Math,13
+90,2024-01-24,1029,Statistics Made Easy,Math,21
+91,2024-06-29,1031,Web Development,Programming,7
+92,2024-04-25,1021,ML Guide,AI,27
+93,2024-03-07,1018,Python Basics,Programming,29
+94,2024-02-23,1003,Data Science 101,Data Science,12
+95,2024-01-24,1032,Web Development,Programming,19
+96,2024-05-30,1002,Web Development,Programming,14
+97,2024-01-17,1040,Data Science 101,Data Science,5
+98,2024-02-12,1048,Python Basics,Programming,11
+99,2024-06-18,1026,Statistics Made Easy,Math,7
+100,2024-06-01,1024,Data Science 101,Data Science,17
